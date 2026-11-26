@@ -1,21 +1,36 @@
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
+    <meta charset="UTF-8">
     <title>beaned</title>
 
-    <meta property="og:title" content="beaned" />
-    <meta property="og:description" content="getBeaned" />
-    <meta property="og:url" content="https://nyos.dev/beaned" />
+    <meta property="og:type" content="video.other">
+    <meta property="og:title" content="beaned">
+    <meta property="og:description" content="getBeaned">
+    <meta property="og:url" content="https://nyos.dev/beaned">
 
-    <meta property="og:video" content="https://nyos.dev/bean.mp4" />
-    <meta property="og:video:secure_url" content="https://nyos.dev/bean.mp4" />
-    <meta property="og:video:height" content="270" />
-    <meta property="og:video:width" content="492" />
-    <meta property="og:video:type" content="video/mp4" />
+    <meta property="og:video" content="https://nyos.dev/bean.mp4">
+    <meta property="og:video:url" content="https://nyos.dev/bean.mp4">
+    <meta property="og:video:secure_url" content="https://nyos.dev/bean.mp4">
+    <meta property="og:video:type" content="video/mp4">
+    <meta property="og:video:width" content="492">
+    <meta property="og:video:height" content="270">
 
-    <meta name="theme-color" content="#C18742" />
+    <meta name="twitter:card" content="player">
+    <meta name="twitter:title" content="beaned">
+    <meta name="twitter:description" content="getBeaned">
+    <meta name="twitter:player" content="https://nyos.dev/beaned">
+    <meta name="twitter:player:width" content="492">
+    <meta name="twitter:player:height" content="270">
+    <meta name="twitter:player:stream" content="https://nyos.dev/bean.mp4">
+    <meta name="twitter:player:stream:content_type" content="video/mp4">
+
+    <meta name="theme-color" content="#C18742">
 </head>
 
-<body>
-    <iframe src="bean.mp4" frameborder="0" allowfullscreen></iframe>
+<body style="margin:0; background:black;">
+    <video width="492" height="270" controls autoplay playsinline>
+        <source src="https://nyos.dev/bean.mp4" type="video/mp4">
+    </video>
 </body>
 </html>
